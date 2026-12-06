@@ -4,6 +4,14 @@ title: "No Self-Authorizing Norms: Formal Verification Suite"
 type: software
 version: "1.0.0"
 license: Apache-2.0
+date-released: "2026-12-06"
+commit: "ea29e2b9b1e559d0c88de20b4a0824609ecd2fa1"
+repository-code: "https://github.com/efratshahaf-oss/no-self-authorizing-norms"
+url: "https://github.com/efratshahaf-oss/no-self-authorizing-norms/releases/tag/v1.0.0"
+identifiers:
+  - description: "Software Heritage revision for release v1.0.0"
+    type: swh
+    value: "swh:1:rev:ea29e2b9b1e559d0c88de20b4a0824609ecd2fa1"
 authors:
   - family-names: Shahaf
     given-names: Efrat Lia
