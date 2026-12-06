@@ -1,0 +1,19 @@
+name = "no-self-authorizing-norms"
+version = "1.0.0"
+description = "Lean proofs for the Diagnostic Closure Theorem and the architecture of normative authority."
+keywords = ["modal logic", "formal verification", "normative authority"]
+license = "Apache-2.0"
+defaultTargets = ["DiagnosticClosure", "Entitlement", "Grounded", "Defeat"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "DiagnosticClosure"
+
+[[lean_lib]]
+name = "Entitlement"
+
+[[lean_lib]]
+name = "Grounded"
+
+[[lean_lib]]
+name = "Defeat"

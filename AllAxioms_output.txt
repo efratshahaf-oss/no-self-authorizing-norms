@@ -1,0 +1,154 @@
+'DiagnosticClosure.lemma_A_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.normerr_iff_not_rfix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.fix_imp_rfix' does not depend on any axioms
+'DiagnosticClosure.fix_imp_selfauth' does not depend on any axioms
+'DiagnosticClosure.TR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.prop_A_2_1' does not depend on any axioms
+'DiagnosticClosure.lemma_E_1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.lemma_E_1b' does not depend on any axioms
+'DiagnosticClosure.cor_E_1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.cor_E_1a'' does not depend on any axioms
+'DiagnosticClosure.prop_D_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.lemma_E_1e_b' does not depend on any axioms
+'DiagnosticClosure.lemma_E_1e_a' does not depend on any axioms
+'DiagnosticClosure.thm_E_1e' does not depend on any axioms
+'DiagnosticClosure.thm_E_1e'' does not depend on any axioms
+'DiagnosticClosure.cor_E_1f' does not depend on any axioms
+'DiagnosticClosure.prop_C_2' depends on axioms: [propext, Quot.sound]
+'DiagnosticClosure.thm_F_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagnosticClosure.M_Dminus_frame' depends on axioms: [propext, Quot.sound]
+'DiagnosticClosure.thm_D_1' depends on axioms: [propext, Quot.sound]
+'Entitlement.chain_suffix' does not depend on any axioms
+'Entitlement.chain_prefix' does not depend on any axioms
+'Entitlement.confersPlus_chain' does not depend on any axioms
+'Entitlement.chain_confersPlus' does not depend on any axioms
+'Entitlement.not_nodup_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entitlement.simple_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entitlement.E1_imp_E1_paper' does not depend on any axioms
+'Entitlement.E1_paper_imp_E1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entitlement.E1_iff_E1_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entitlement.thm_4_1' does not depend on any axioms
+'Entitlement.cor_4_1a' does not depend on any axioms
+'Entitlement.prop_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entitlement.grPlus_iff_confersPlus' does not depend on any axioms
+'Entitlement.thm_6_1_general' depends on axioms: [propext, Quot.sound]
+'Entitlement.sigma_posits' does not depend on any axioms
+'Entitlement.thm_6_1' depends on axioms: [propext, Quot.sound]
+'Entitlement.obs_10_1' does not depend on any axioms
+'Entitlement.thm_4_1_successor' does not depend on any axioms
+'Entitlement.confersPlus_src' does not depend on any axioms
+'Entitlement.no_chain_of_no_edge' does not depend on any axioms
+'Entitlement.const0_ne_e' depends on axioms: [propext]
+'Entitlement.S1_no_chain_from_K' depends on axioms: [propext]
+'Entitlement.prop_5_1a' depends on axioms: [propext]
+'Entitlement.prop_5_1b' depends on axioms: [propext]
+'Entitlement.S2_sep' depends on axioms: [propext]
+'Entitlement.S3_sep' depends on axioms: [propext]
+'Entitlement.S5_E1_sep' depends on axioms: [propext]
+'Entitlement.S5_E4_sep' depends on axioms: [propext]
+'Entitlement.S5_independence' depends on axioms: [propext]
+'Entitlement.P1_model' depends on axioms: [propext]
+'Entitlement.prop_3_1' depends on axioms: [propext]
+'Entitlement.realist_verdict_necessity' does not depend on any axioms
+'Entitlement.realist_object_necessity' depends on axioms: [propext]
+'Entitlement.rp3_b' depends on axioms: [propext]
+'Entitlement.sigmaG_posits' does not depend on any axioms
+'Entitlement.rp3_a' depends on axioms: [propext]
+'Entitlement.Kcm_anchor' depends on axioms: [propext]
+'Entitlement.anchorfree_countermodel' depends on axioms: [propext]
+'Entitlement.successor_satisfiable' depends on axioms: [propext]
+'Grounded.rchain_suffix' does not depend on any axioms
+'Grounded.rchain_prefix' does not depend on any axioms
+'Grounded.rplus_chain' does not depend on any axioms
+'Grounded.chain_rplus' does not depend on any axioms
+'Grounded.not_nodup_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.simple_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.irrefl_iff_no_simple_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.grPlus_iff_rplus' does not depend on any axioms
+'Grounded.grPlus_src' does not depend on any axioms
+'Grounded.no_chain_of_no_edge_gr' does not depend on any axioms
+'Grounded.P1_iff_P1_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.tracking_det' does not depend on any axioms
+'Grounded.det_trans' does not depend on any axioms
+'Grounded.grPlus_det' does not depend on any axioms
+'Grounded.cor_E_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.prop_I_1b' does not depend on any axioms
+'Grounded.prop_I_1b_const' does not depend on any axioms
+'Grounded.cor_I_1c' does not depend on any axioms
+'Grounded.prop_I_2_i' does not depend on any axioms
+'Grounded.prop_I_2_iii' does not depend on any axioms
+'Grounded.prop_I_5' does not depend on any axioms
+'Grounded.prop_I_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grounded.reduct_invariant' does not depend on any axioms
+'Grounded.aS'_01' depends on axioms: [propext]
+'Grounded.sgm_ne_aS'' depends on axioms: [propext]
+'Grounded.aS'_of_sgm' depends on axioms: [propext]
+'Grounded.three_readings_share_reduct' depends on axioms: [propext]
+'Grounded.prop_H_1a' depends on axioms: [propext]
+'Grounded.prop_H_1b' depends on axioms: [propext]
+'Grounded.prop_I_2_ii' depends on axioms: [propext]
+'Grounded.complP_injective' depends on axioms: [propext, Quot.sound]
+'Grounded.complP_ne' depends on axioms: [propext]
+'Grounded.prop_I_3' depends on axioms: [propext, Quot.sound]
+'Grounded.sep_dichotomy' depends on axioms: [propext, Quot.sound]
+'Grounded.prop_I_3_nonremovable' depends on axioms: [propext, Quot.sound]
+'Grounded.prop_I_4_drop3' depends on axioms: [propext]
+'Grounded.prop_I_4_drop1' depends on axioms: [propext]
+'Grounded.prop_I_4_drop2' depends on axioms: [propext]
+'Grounded.A1c_sep' depends on axioms: [propext]
+'Grounded.A2c_sep' depends on axioms: [propext]
+'Grounded.A1c_ne_A2c' depends on axioms: [propext]
+'Grounded.prop_I_4_dropHigher' depends on axioms: [propext]
+'Grounded.aS2_01' depends on axioms: [propext]
+'Grounded.sgW_sep' depends on axioms: [propext]
+'Grounded.sgW_ne_aS2' depends on axioms: [propext]
+'Grounded.sgW_ne_c1' depends on axioms: [propext]
+'Grounded.prop_I_7' depends on axioms: [propext]
+'Grounded.MW_complete' depends on axioms: [propext]
+'Grounded.aS3_01' depends on axioms: [propext]
+'Grounded.sgB_sep' depends on axioms: [propext]
+'Grounded.c5_ne_c1' depends on axioms: [propext]
+'Grounded.c5_ne_c2' depends on axioms: [propext]
+'Grounded.c5_ne_aS3' depends on axioms: [propext]
+'Grounded.sgB_ne_c1' depends on axioms: [propext]
+'Grounded.sgB_ne_c2' depends on axioms: [propext]
+'Grounded.sgB_ne_aS3' depends on axioms: [propext]
+'Grounded.prop_I_9' depends on axioms: [propext]
+'Grounded.aS''_01' depends on axioms: [propext]
+'Grounded.gs_ne_c1' depends on axioms: [propext]
+'Grounded.c0_ne_gs' depends on axioms: [propext]
+'Grounded.c0_ne_c1' depends on axioms: [propext]
+'Grounded.thm_E_3_2' depends on axioms: [propext]
+'Grounded.weakened_bridge_fails' depends on axioms: [propext]
+'Defeat.comp_iff_canon_nonempty' does not depend on any axioms
+'Defeat.thm_5_1' does not depend on any axioms
+'Defeat.cor_5_2_E5' does not depend on any axioms
+'Defeat.cor_5_2' does not depend on any axioms
+'Defeat.AD_G2_imp_C3' does not depend on any axioms
+'Defeat.C4_imp_G3' does not depend on any axioms
+'Defeat.lemma_4_1_i_completion' does not depend on any axioms
+'Defeat.lemma_4_1_i_comp' depends on axioms: [propext]
+'Defeat.lemma_4_1_ii' depends on axioms: [propext]
+'Defeat.prop_6_2_i_ii' does not depend on any axioms
+'Defeat.finite_functional_scheme' depends on axioms: [propext]
+'Defeat.functional_scheme_finite' depends on axioms: [propext]
+'Defeat.functional_scheme_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defeat.prop_6_2_i_iii' does not depend on any axioms
+'Defeat.thm_6_3_core' does not depend on any axioms
+'Defeat.prop_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defeat.prop_6_1a' depends on axioms: [propext]
+'Defeat.prop_6_1b' depends on axioms: [propext]
+'Defeat.S1_reduct_TE' depends on axioms: [propext]
+'Defeat.prop_6_1b_full' depends on axioms: [propext]
+'Defeat.no_sound_total_in_S1' depends on axioms: [propext]
+'Defeat.Ksh_01' depends on axioms: [propext]
+'Defeat.S2_sep' depends on axioms: [propext]
+'Defeat.G3_not_C4' depends on axioms: [propext]
+'Defeat.S3_sorting_trap' depends on axioms: [propext]
+'Defeat.eS4_10' depends on axioms: [propext]
+'Defeat.S4_sep' depends on axioms: [propext]
+'Defeat.S5_G1_sep' depends on axioms: [propext]
+'Defeat.S5_G2_sep' depends on axioms: [propext]
+'Defeat.S5_G3_sep' depends on axioms: [propext]
+'Defeat.S5_independence' depends on axioms: [propext]
+'Defeat.two_realization_exhibit' depends on axioms: [propext]

@@ -1,0 +1,58 @@
+name: Formal Verification
+
+'on':
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  python:
+    name: Python finite-model verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.14'
+      - name: Run Appendix E factorization checks
+        run: python -X utf8 verify_synthetic_premise_factorization.py
+      - name: Run Appendix A and B checks
+        run: python -X utf8 verify_core_apparatus.py
+      - name: Run non-removability and two-pertaining-role checks
+        run: python -X utf8 verify_nonremovability_and_dual_pertaining.py
+      - name: Run Appendix F entitlement grounding checks
+        run: python -X utf8 verify_entitlement_grounding.py
+      - name: Run Appendix G defeater corrigibility checks
+        run: python -X utf8 verify_defeater_corrigibility.py
+
+  lean:
+    name: Lean 4 proofs and axiom audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.14'
+      - name: Install Lean version manager
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            https://elan.lean-lang.org/elan-init.sh -o "${RUNNER_TEMP}/elan-init.sh"
+          sh "${RUNNER_TEMP}/elan-init.sh" -y --default-toolchain none --no-modify-path
+          printf '%s\n' "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build the four libraries with warnings treated as errors
+        run: lake --wfail build
+      - name: Check the dependencies of all 154 audited theorems
+        run: python -X utf8 check_axioms.py

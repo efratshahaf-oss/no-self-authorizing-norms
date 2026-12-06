@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this verification suite, please cite the software and identify the release or commit you used."
+title: "No Self-Authorizing Norms: Formal Verification Suite"
+type: software
+version: "1.0.0"
+license: Apache-2.0
+authors:
+  - family-names: Shahaf
+    given-names: Efrat Lia
+    orcid: https://orcid.org/0009-0000-5805-7649
+    affiliation: Independent Researcher
+keywords:
+  - formal verification
+  - Lean 4
+  - finite model checking
+  - modal logic
+  - normative authority
+  - diagnostic closure theorem
+  - structural pluralism
+references:
+  - type: article
+    title: "No Self-Authorizing Norms: The Diagnostic Closure Theorem"
+    authors:
+      - family-names: Shahaf
+        given-names: Efrat Lia
+        orcid: https://orcid.org/0009-0000-5805-7649
+    url: https://philpapers.org/archive/SHAWMJ.pdf#page=1
