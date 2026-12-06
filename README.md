@@ -56,4 +56,4 @@ python -X utf8 verify_defeater_corrigibility.py
 
 ## Citation and license
 
-Cite this software using [`CITATION.cff`](CITATION.cff) and identify the commit or release used. Cite the [PhilPapers paper](https://philpapers.org/archive/SHAWMJ.pdf#page=1) separately for its philosophical argument and printed proofs. The code is available under the [Apache License, Version 2.0](LICENSE).
+Cite this software using [`CITATION.cff`](CITATION.cff) or the [Zenodo DOI for v1.0.0](https://doi.org/10.5281/zenodo.24881249). For other versions, identify the commit or release used. See the [manuscript on PhilArchive](https://philarchive.org/rec/SHAWMJ) for the philosophical argument and the [formal companion](docs/formal-companion.docx) for the proofs and countermodels. The code is available under the [Apache License, Version 2.0](LICENSE).
