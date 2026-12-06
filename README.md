@@ -1,8 +1,8 @@
-# No Self-Authorizing Norms — Formal Verification Suite
+# No Self-Authorizing Norms: The Diagnostic Closure Theorem
 
 Efrat Lia Shahaf's Lean 4 proofs and Python finite-model checks for the **Diagnostic Closure Theorem** and related results about normative authority, modal non-derivability and framework-level error. The Lean project uses the Lean distribution without Mathlib or other third-party packages. The Python scripts use the standard library.
 
-[Formal companion](docs/formal-companion.docx) · [Software citation](CITATION.cff) · [Author's ORCID](https://orcid.org/0009-0000-5805-7649)
+[Manuscript record on PhilArchive](https://philarchive.org/rec/SHAWMJ) · [Formal companion](docs/formal-companion.docx) · [Software citation](CITATION.cff) · [Author's ORCID](https://orcid.org/0009-0000-5805-7649)
 
 The bundled sources reproduce the author’s Appendix H verification snapshot, including the v154 Lean source comments and the later finite-model checks. `AllAxioms_output.txt` is the recorded Lean 4.34.1 output for that suite.
 
@@ -10,7 +10,7 @@ The bundled sources reproduce the author’s Appendix H verification snapshot, i
 
 The Diagnostic Closure Theorem shows that, on a transitive frame, diagnostic fixation (`DFIX`) at a configuration rules out framework-level error (`NORMERR`) at every accessible configuration. The formalization distinguishes this persistence result from the explication of judgment: assuming the anchored framework-level error condition, judgment requires a distinct pertaining role whose authority the assessed commitments do not fix. These results hold relative to the stated definitions and hypotheses. Interpreting an actual practice, defending the premise about judgment, and choosing a first-order moral standard require separate arguments.
 
-The [published v166 paper, *No Self-Authorizing Norms: The Diagnostic Closure Theorem*](https://philpapers.org/archive/SHAWMJ.pdf#page=1), supplies the appendix numbers used below. The later manuscript *Why Moral Judgment Requires Structural Pluralism* (v203) is a separate article. Its account of the observing role and moral weighing goes beyond the formal results reproduced here.
+Version 166 of *No Self-Authorizing Norms: The Diagnostic Closure Theorem* supplies the appendix numbers used below. The author's revision 203 is titled *Why Moral Judgment Requires Structural Pluralism*. Its account of the observing role and moral weighing goes beyond the formal results reproduced here.
 
 ## Results and source files
 
