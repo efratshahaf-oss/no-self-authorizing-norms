@@ -2,7 +2,7 @@
 
 Efrat Lia Shahaf's Lean 4 proofs and Python finite-model checks for the **Diagnostic Closure Theorem** and related results about normative authority, modal non-derivability and framework-level error. The Lean project uses the Lean distribution without Mathlib or other third-party packages. The Python scripts use the standard library.
 
-[Manuscript record on PhilArchive](https://philarchive.org/rec/SHAWMJ) · [Formal companion](docs/formal-companion.docx) · [Software citation](CITATION.cff) · [Author's ORCID](https://orcid.org/0009-0000-5805-7649)
+[Manuscript PDF (revision 204)](https://zenodo.org/records/21660446/preview/Why_Moral_Judgment_Requires_Structural_Pluralism_204.pdf?include_deleted=0) · [Formal companion](docs/formal-companion.docx) · [Software citation](CITATION.cff) · [Author's ORCID](https://orcid.org/0009-0000-5805-7649)
 
 The bundled sources reproduce the author’s Appendix H verification snapshot, including the v154 Lean source comments and the later finite-model checks. `AllAxioms_output.txt` is the recorded Lean 4.34.1 output for that suite.
 
@@ -56,4 +56,4 @@ python -X utf8 verify_defeater_corrigibility.py
 
 ## Citation and license
 
-Cite this software using [`CITATION.cff`](CITATION.cff) or the [Zenodo DOI for v1.0.0](https://doi.org/10.5281/zenodo.24881249). For other versions, identify the commit or release used. See the [manuscript on PhilArchive](https://philarchive.org/rec/SHAWMJ) for the philosophical argument and the [formal companion](docs/formal-companion.docx) for the proofs and countermodels. The code is available under the [Apache License, Version 2.0](LICENSE).
+Cite this software using [`CITATION.cff`](CITATION.cff) or the [Zenodo DOI for v1.0.0](https://doi.org/10.5281/zenodo.24881249). For other versions, identify the commit or release used. See the [manuscript PDF (revision 204)](https://zenodo.org/records/21660446/preview/Why_Moral_Judgment_Requires_Structural_Pluralism_204.pdf?include_deleted=0) for the philosophical argument and the [formal companion](docs/formal-companion.docx) for the proofs and countermodels. The code is available under the [Apache License, Version 2.0](LICENSE).
