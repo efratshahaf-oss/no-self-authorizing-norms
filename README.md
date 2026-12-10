@@ -10,7 +10,7 @@ The bundled sources reproduce the author’s Appendix H verification snapshot, i
 
 The Diagnostic Closure Theorem shows that, on a transitive frame, diagnostic fixation (`DFIX`) at a configuration rules out framework-level error (`NORMERR`) at every accessible configuration. The formalization distinguishes this persistence result from the explication of judgment: assuming the anchored framework-level error condition, judgment requires a distinct pertaining role whose authority the assessed commitments do not fix. These results hold relative to the stated definitions and hypotheses. Interpreting an actual practice, defending the premise about judgment, and choosing a first-order moral standard require separate arguments.
 
-Version 166 of *No Self-Authorizing Norms: The Diagnostic Closure Theorem* supplies the appendix numbers used below. The author's revision 203 is titled *Why Moral Judgment Requires Structural Pluralism*. Its account of the observing role and moral weighing goes beyond the formal results reproduced here.
+Version 166 of *No Self-Authorizing Norms: The Diagnostic Closure Theorem* supplies the appendix numbers used below. The author's revision 204 is titled *Why Moral Judgment Requires Structural Pluralism*. Its account of the observing role and moral weighing goes beyond the formal results reproduced here.
 
 ## Results and source files
 
